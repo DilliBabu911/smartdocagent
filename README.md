@@ -62,7 +62,7 @@ Low-confidence outputs don't silently fail — they route to an escalation node 
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/dillibabu-devineni/smartdocagent.git
+git clone https://github.com/DilliBabu911/smartdocagent.git
 cd smartdocagent
 pip install -r requirements.txt
 
