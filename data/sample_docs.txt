@@ -1,0 +1,350 @@
+================================================================================
+SMARTDOCAGENT ENTERPRISE KNOWLEDGE BASE
+Company: TechCorp Inc. | Version: 2.0 | Last Updated: January 2026
+================================================================================
+This document is the official knowledge base for TechCorp's internal operations.
+It covers HR policies, IT support, finance, AI/ML engineering standards, and
+project delivery processes. All employees must follow these guidelines.
+================================================================================
+
+
+================================================================================
+SECTION 1: HUMAN RESOURCES — LEAVE & ATTENDANCE POLICY
+================================================================================
+
+1.1 Annual Leave Entitlement
+------------------------------
+All full-time employees are entitled to 15 days of paid annual leave per
+calendar year. Part-time employees receive leave on a pro-rata basis.
+Leave entitlement increases to 18 days after 3 years of service, and 21
+days after 5 years of service. Contractors are not entitled to paid leave
+unless specified in their contract.
+
+1.2 How To Apply For Leave
+----------------------------
+Leave must be applied for at least 3 working days in advance through the
+HR portal at hr.techcorp.com. Emergency leave exceptions require manager
+approval within 24 hours. Leave applications submitted less than 3 days
+in advance without valid reason may be rejected.
+
+1.3 Sick Leave Policy
+----------------------
+Employees are entitled to 10 days of paid sick leave per year. A medical
+certificate is required for sick leave exceeding 3 consecutive days.
+Unused sick leave does not carry forward to the next year. Sick leave
+cannot be taken immediately before or after public holidays without a
+medical certificate.
+
+1.4 Carry Forward and Encashment
+----------------------------------
+Up to 5 days of unused annual leave can be carried forward to the next
+calendar year. Leave carried forward must be used within the first
+3 months of the new year or it lapses. Leave encashment is allowed up to
+a maximum of 5 days per year, paid at the employee's basic daily rate.
+
+1.5 Maternity and Paternity Leave
+-----------------------------------
+Primary caregivers are entitled to 26 weeks of paid maternity leave.
+Secondary caregivers receive 5 working days of paid paternity leave.
+Adoption leave follows the same rules as maternity/paternity leave.
+Employees must notify HR at least 8 weeks before the expected leave start date.
+
+1.6 Public Holidays
+--------------------
+TechCorp observes 11 federal public holidays per year. When a public
+holiday falls on a weekend, the following Monday is treated as a
+substitute holiday. A list of public holidays is published on the HR
+portal by November 30 each year for the following calendar year.
+
+1.7 Unpaid Leave
+-----------------
+Employees may apply for unpaid leave for personal reasons, subject to
+manager and HR approval. Unpaid leave does not count toward service
+tenure for leave entitlement calculations. Maximum unpaid leave allowed
+is 30 days per year without impacting employment status.
+
+
+================================================================================
+SECTION 2: IT SUPPORT AND INFRASTRUCTURE
+================================================================================
+
+2.1 Password Reset
+-------------------
+To reset your company password, go to it-portal.techcorp.com and click
+"Forgot Password". Enter your company email and follow the verification
+steps. If you are locked out and cannot access the portal, call the IT
+helpdesk on extension 4357 (HELP). Passwords must be at least 12
+characters and changed every 90 days.
+
+2.2 Laptop and Hardware Support
+---------------------------------
+For laptop issues, raise a support ticket at helpdesk@techcorp.com with
+your device serial number, a description of the issue, and your location.
+Critical hardware failures are resolved within 4 business hours. Standard
+requests are resolved within 2 business days. New equipment requests
+require manager approval and take 5-7 business days to provision.
+
+2.3 VPN and Remote Access
+---------------------------
+VPN access requires prior approval from your line manager. Submit form
+IT-001 through the IT portal. VPN credentials are provisioned within
+1 business day of approval. All remote access must use the company VPN —
+accessing company systems without VPN is a security policy violation.
+VPN sessions automatically disconnect after 8 hours of inactivity.
+
+2.4 Software Installation
+---------------------------
+Standard software from the approved list can be installed self-service
+through the Software Center on your laptop. Non-standard software
+installations require IT approval through the software request form IT-002.
+Approval takes 2 business days. Installing unlicensed software is a
+violation of company policy and grounds for disciplinary action.
+
+2.5 Data Security and Device Policy
+-------------------------------------
+All company laptops must have antivirus software enabled at all times.
+Full disk encryption is mandatory and is pre-configured on all company
+devices. Employees must not store company data on personal devices or
+unauthorized cloud storage services. Data classified as Confidential or
+Restricted must never be sent via personal email.
+
+2.6 IT Incident Severity Levels
+---------------------------------
+Severity 1 (Critical): Complete system outage affecting all users.
+Response time: 15 minutes. Resolution target: 2 hours.
+Severity 2 (High): Partial outage or key system degraded.
+Response time: 1 hour. Resolution target: 4 hours.
+Severity 3 (Medium): Non-critical issue affecting some users.
+Response time: 4 hours. Resolution target: 2 business days.
+Severity 4 (Low): Minor issue or enhancement request.
+Response time: 1 business day. Resolution target: 5 business days.
+
+
+================================================================================
+SECTION 3: FINANCE AND EXPENSE REIMBURSEMENT
+================================================================================
+
+3.1 Submission Deadlines
+--------------------------
+All travel and business expense claims must be submitted within 30 calendar
+days of the expenditure date. Claims submitted after 30 days will not be
+reimbursed without written approval from the Finance Director. End-of-year
+expenses must be submitted by December 20 for same-year processing.
+
+3.2 Meal Allowances
+--------------------
+Breakfast: up to $20 per day when travel starts before 7am.
+Lunch: up to $25 per day for business travel days.
+Dinner: up to $50 per day when travel extends past 7pm.
+Total daily meal cap: $75 per day. Alcohol is not reimbursable.
+Client entertainment meals require prior manager approval and a list
+of attendees submitted with the claim.
+
+3.3 Hotel and Accommodation
+-----------------------------
+All hotel stays for business travel must be pre-approved and booked
+through the company travel portal at travel.techcorp.com. The maximum
+approved rate is $200 per night in standard cities and $300 per night
+in high-cost cities (New York, San Francisco, London, Singapore).
+Hotel stays booked outside the portal are reimbursed up to 80% of
+the approved rate only.
+
+3.4 Receipt Requirements
+--------------------------
+Receipts are required for all individual expenses above $25.
+Expenses below $25 can be claimed without receipts but must be
+itemized. Credit card statements alone are not acceptable as receipts.
+Original receipts must be attached to the expense claim or photographed
+and uploaded through the expenses portal.
+
+3.5 International Travel
+--------------------------
+International travel requires VP-level approval at least 2 weeks in
+advance. Visa and travel insurance costs are fully reimbursable with
+receipts. Foreign currency expenses are reimbursed at the exchange rate
+on the date of expenditure using the rate from xe.com. Business class
+is approved for flights over 8 hours only, with VP approval.
+
+3.6 Reimbursement Timeline
+----------------------------
+Reimbursements are processed in the monthly payroll cycle. Claims
+submitted by the 15th of the month are processed in the same month's
+payroll. Claims submitted after the 15th are processed in the following
+month. Reimbursements are paid directly to the employee's registered
+bank account.
+
+
+================================================================================
+SECTION 4: AI/ML ENGINEERING STANDARDS
+================================================================================
+
+4.1 New Engineer Onboarding
+-----------------------------
+All new AI/ML engineers must complete the following in week 1:
+- LangChain fundamentals tutorial (internal LMS course AI-101)
+- Vector database workshop (internal course AI-102)
+- Code review standards training (internal course ENG-001)
+- Complete access setup: GitHub, AWS, Snowflake, LangSmith, ChromaDB
+
+Access to all AI development tools is provisioned on day 1 by the
+IT team. Provisioning request must be submitted by the hiring manager
+at least 3 days before the start date.
+
+4.2 Model Development Standards
+---------------------------------
+All new models and AI pipelines must follow these standards:
+- Every model must have a model card documenting: architecture, training
+  data, known limitations, performance benchmarks, and intended use.
+- All prompts must be version-controlled in Git alongside the code.
+- Fine-tuned models must be evaluated against the golden dataset before
+  any deployment to staging or production.
+- Model evaluation results must be logged to LangSmith with the model
+  version, dataset version, and timestamp.
+
+4.3 RAG Pipeline Standards
+----------------------------
+When building RAG systems, follow these guidelines:
+- Chunk size: 600-1000 characters depending on document type.
+  Technical documents: 800 chars. Narrative documents: 1000 chars.
+- Always use overlap of at least 10% of chunk size.
+- Use hybrid retrieval (dense + keyword) for domain-specific content.
+- Evaluate retrieval quality using precision@k and recall@k on a
+  domain-specific test set before production deployment.
+- Vector databases approved for use: ChromaDB (development), Pinecone (production).
+
+4.4 Agent Development Standards
+---------------------------------
+Multi-agent systems must follow the LangGraph framework. All agents must:
+- Have explicit state management using TypedDict AgentState.
+- Implement human-in-the-loop controls for all high-stakes decisions.
+- Include confidence scoring before delivering any response.
+- Log every agent invocation to LangSmith for traceability.
+- Handle errors gracefully — failed tool calls must not crash the agent.
+
+4.5 Production Deployment Checklist
+-------------------------------------
+Before deploying any AI system to production:
+[ ] All unit tests passing (minimum 80% coverage)
+[ ] Golden dataset evaluation passing (minimum 85% pass rate)
+[ ] LangSmith tracing configured and verified
+[ ] PII detection and redaction pipeline active
+[ ] Human-in-the-loop escalation path tested
+[ ] Rollback procedure documented and tested
+[ ] Model card updated with current performance metrics
+[ ] Security review completed for any external API integrations
+
+4.6 LangSmith Observability Requirements
+------------------------------------------
+All production AI systems must have LangSmith tracing enabled.
+The LangSmith dashboard is at smith.langchain.com. Each project
+must track: chain execution traces, latency per step, token consumption,
+retrieval quality scores, and answer quality scores. Alerts must be
+configured for: accuracy drop below baseline, latency above 5 seconds,
+error rate above 2%, and hallucination rate above 5%.
+
+4.7 Code Review Standards
+---------------------------
+All code changes require at least one peer review before merging.
+No direct commits to the main branch are allowed. Pull requests must
+include: description of changes, test results, and LangSmith trace
+screenshots for AI pipeline changes. Code reviews must be completed
+within 2 business days. Critical bug fixes may bypass the 2-day
+standard with team lead approval.
+
+
+================================================================================
+SECTION 5: PROJECT DELIVERY PROCESS
+================================================================================
+
+5.1 Sprint Structure
+---------------------
+TechCorp engineering teams follow 2-week sprints. Sprint planning
+happens every other Monday at 10am. Daily standups are at 9:30am
+via Microsoft Teams. Sprint retrospectives are held on the last
+Friday of each sprint. Velocity is tracked in Jira and reviewed
+quarterly for planning accuracy improvement.
+
+5.2 Definition of Done
+------------------------
+A task is considered complete when all of the following are true:
+- Code merged to main branch with passing CI/CD pipeline
+- Unit tests written and passing with minimum 80% coverage
+- Documentation updated (code comments + wiki if applicable)
+- Product owner has accepted the delivered feature
+- No critical or high severity bugs introduced
+
+5.3 AI Project Delivery Milestones
+------------------------------------
+AI projects follow these standard milestones:
+Week 1-2: Requirements gathering and data assessment
+Week 3-4: Data pipeline and RAG architecture design
+Week 5-6: MVP build and internal testing
+Week 7-8: Evaluation, red-teaming, and stakeholder review
+Week 9-10: Production deployment and monitoring setup
+Week 11+: Continuous improvement based on production metrics
+
+5.4 Stakeholder Communication
+-------------------------------
+Project status must be communicated to stakeholders weekly via email
+or Confluence page update. Major milestones, risks, and blockers must
+be escalated to the project sponsor within 24 hours of identification.
+Monthly executive briefings are held for projects over $500K in scope.
+
+5.5 Risk Management
+---------------------
+All identified project risks must be logged in the risk register in Jira.
+Each risk must have: probability (Low/Medium/High), impact (Low/Medium/High),
+mitigation strategy, and assigned owner. Risks rated High-High must be
+escalated to the delivery director within 2 business days.
+
+
+================================================================================
+SECTION 6: RESPONSIBLE AI AND GOVERNANCE POLICY
+================================================================================
+
+6.1 Responsible AI Principles
+--------------------------------
+TechCorp is committed to responsible AI development. All AI systems must:
+- Be transparent: users must know they are interacting with an AI system.
+- Be fair: systems must be tested for bias across demographic groups.
+- Be accountable: every AI decision must be traceable to an audit log.
+- Protect privacy: PII must be detected and redacted before processing.
+- Be safe: human review mechanisms must exist for high-risk outputs.
+
+6.2 PII Handling
+-----------------
+Personally identifiable information (PII) must never enter a vector
+database or be sent to an external LLM without explicit anonymization.
+PII categories requiring redaction: full names, email addresses, phone
+numbers, national ID numbers, financial account numbers, health records,
+and home addresses. The approved PII detection library is presidio
+(Microsoft). All redaction must be logged for audit purposes.
+
+6.3 Model Risk Management
+---------------------------
+All production AI models must have a Model Risk Management (MRM)
+assessment completed before deployment. The MRM assessment covers:
+intended use, potential misuse scenarios, failure mode analysis,
+performance monitoring plan, and bias testing results. Models with
+High risk rating require Chief AI Officer sign-off before deployment.
+
+6.4 Audit Trail Requirements
+------------------------------
+Every AI system output delivered to a user must be traceable back to:
+the model version that generated it, the retrieved documents used as
+context, the prompt template version, and the timestamp of generation.
+Audit logs must be retained for a minimum of 2 years. Access to audit
+logs is restricted to authorized personnel only.
+
+6.5 Incident Response for AI Systems
+--------------------------------------
+When an AI system produces harmful, biased, or incorrect output at scale:
+Step 1: Immediately disable or throttle the affected system.
+Step 2: Notify the AI Governance team within 1 hour.
+Step 3: Conduct root cause analysis within 24 hours.
+Step 4: Implement fix and re-evaluate on golden dataset.
+Step 5: Communicate resolution to affected users within 48 hours.
+Step 6: Update model card with the incident and resolution details.
+================================================================================
+END OF KNOWLEDGE BASE — TechCorp Inc.
+================================================================================

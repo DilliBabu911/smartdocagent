@@ -1,0 +1,40 @@
+# ============================================================
+# REQUIREMENTS — SmartDocAgent Project
+# Install all with:  pip install -r requirements.txt
+# ============================================================
+
+# Core LLM framework — the brain of our agent system
+langchain==0.2.16
+langchain-openai==0.1.22
+langchain-community==0.2.16
+
+# LangGraph — builds the multi-agent workflow (state machine)
+langgraph==0.2.14
+
+# OpenAI — the LLM we call (GPT-4)
+openai==1.40.0
+
+# Vector database — stores document embeddings for RAG
+chromadb==0.5.5
+
+# Document loaders — reads PDFs and text files
+pypdf==4.3.1
+
+# Text splitting — breaks documents into chunks for RAG
+tiktoken==0.7.0
+
+# FastAPI — exposes our agent as a REST + WebSocket API
+fastapi==0.112.0
+uvicorn==0.30.5
+websockets==12.0
+
+# LangSmith — traces every agent call for observability
+langsmith==0.1.98
+
+# RAG evaluation — measures retrieval and answer quality
+ragas==0.1.21
+datasets==2.21.0
+
+# Data handling
+pydantic==2.8.2
+python-dotenv==1.0.1
